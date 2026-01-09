@@ -1,4 +1,5 @@
 🚦 Road Accident Analysis Dashboard
+
 📌 Project Overview
 
 The Road Accident Analysis Dashboard analyzes road accident data to identify high-risk locations, accident trends, and severity patterns. Using MS SQL Server for data analysis, Excel for validation, and Power BI for visualization, this project provides actionable insights to improve road safety and support data-driven decision-making.
